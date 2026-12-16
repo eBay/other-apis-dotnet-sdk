@@ -47,6 +47,6 @@ public sealed class TranslationClient
             accessToken,
             () => _kiota.Translate.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

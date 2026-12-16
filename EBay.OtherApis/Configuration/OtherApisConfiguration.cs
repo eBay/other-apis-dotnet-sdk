@@ -20,6 +20,7 @@ public sealed class OtherApisConfiguration
     private string _internationalShippingBaseUrl = "https://api.ebay.com/sell/edelivery_international_shipping/v1";
     private string _translationBaseUrl = "https://api.ebay.com/commerce/translation/v1_beta";
     private string _veroApiV2BaseUrl = "https://api.ebay.com/commerce/vero/v2";
+    private string _graphQLBaseUrl = "https://api.ebay.com/graphql";
 
     public string IdentityBaseUrl
     {
@@ -43,6 +44,12 @@ public sealed class OtherApisConfiguration
     {
         get => _veroApiV2BaseUrl;
         set => _veroApiV2BaseUrl = RequireHttpsOrLoopback(value);
+    }
+
+    public string GraphQLBaseUrl
+    {
+        get => _graphQLBaseUrl;
+        set => _graphQLBaseUrl = RequireHttpsOrLoopback(value);
     }
 
     /// <summary>Fallback bearer token used when no per-call accessToken is supplied.</summary>
@@ -79,7 +86,8 @@ public sealed class OtherApisConfiguration
         "api.ebay.com",
         "api.sandbox.ebay.com",
         "apiz.ebay.com",
-        "apiz.sandbox.ebay.com"
+        "apiz.sandbox.ebay.com",
+        "graphqlapi.sandbox.ebay.com"
     });
 
     /// <summary>
@@ -133,7 +141,8 @@ public sealed class OtherApisConfiguration
             ("IdentityBaseUrl", IdentityBaseUrl),
             ("InternationalShippingBaseUrl", InternationalShippingBaseUrl),
             ("TranslationBaseUrl", TranslationBaseUrl),
-            ("VeroApiV2BaseUrl", VeroApiV2BaseUrl)
+            ("VeroApiV2BaseUrl", VeroApiV2BaseUrl),
+            ("GraphQLBaseUrl", GraphQLBaseUrl)
         })
         {
             var host = NormalizeHost(new Uri(url).Host);

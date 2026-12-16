@@ -1,5 +1,14 @@
 # ChangeLog
 
+## 0.6.0 (12/16/2026)
+
+- The following operations were added to `OtherGraphQLClient`:
+  - `UserAsync`
+- The following members were added to `OtherApisClient`:
+  - `GraphQL`
+- The following members were added to `OtherApisConfiguration`:
+  - `GraphQLBaseUrl`
+
 ## 0.5.1 (12/11/2026)
 
 ### Security

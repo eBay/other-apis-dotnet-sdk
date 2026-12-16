@@ -65,7 +65,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.TransEndTime = transEndTime;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -81,7 +81,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Address_preference.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -102,7 +102,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Address_preference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -129,7 +129,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -155,7 +155,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -174,7 +174,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Bundle[bundleId].Cancel.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -194,7 +194,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Bundle.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -212,7 +212,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Bundle[bundleId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -231,7 +231,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Bundle[bundleId].Label.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -250,7 +250,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Complaint.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -266,7 +266,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Consign_preference.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -292,7 +292,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Consign_preference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -319,7 +319,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -346,7 +346,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -366,7 +366,7 @@ public sealed class InternationalShippingClient
             () => _kiota.Handover_sheet.GetAsync(cfg =>
         {
             cfg.QueryParameters.TrackingNumbers = trackingNumbers;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -396,7 +396,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.PrintPreference = printPreference;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -415,7 +415,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package.Bulk_cancel_packages.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -434,7 +434,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package.Bulk_confirm_packages.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -453,7 +453,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package.Bulk_delete_packages.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -472,7 +472,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[packageId].Cancel.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -490,7 +490,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[packageId].Clone.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -509,7 +509,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[packageId].Confirm.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -529,7 +529,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -547,7 +547,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[packageId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -566,7 +566,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[packageId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -584,7 +584,7 @@ public sealed class InternationalShippingClient
             accessToken,
             () => _kiota.Package[orderLineItemId].Item.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -610,7 +610,7 @@ public sealed class InternationalShippingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -629,6 +629,6 @@ public sealed class InternationalShippingClient
             () => _kiota.Tracking.GetAsync(cfg =>
         {
             cfg.QueryParameters.TrackingNumber = trackingNumber;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

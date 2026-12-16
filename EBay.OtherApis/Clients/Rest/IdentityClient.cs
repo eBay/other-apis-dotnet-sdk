@@ -48,6 +48,6 @@ public sealed class IdentityClient
             accessToken,
             () => _kiota.User.EmptyPathSegment.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

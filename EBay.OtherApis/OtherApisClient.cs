@@ -12,6 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+using EBay.OtherApis.Clients.GraphQL;
 using EBay.OtherApis.Clients.Rest;
 using EBay.OtherApis.Configuration;
 using EBay.OtherApis.Generated.Identity;
@@ -39,6 +40,8 @@ public class OtherApisClient : IDisposable
     public InternationalShippingClient InternationalShipping { get; private set; } = null!;
     public TranslationClient Translation { get; private set; } = null!;
     public VeroApiV2Client VeroApiV2 { get; private set; } = null!;
+
+    public OtherGraphQLClient GraphQL { get; }
 
     /// <summary>Creates a client with its own HTTP connections.</summary>
     public OtherApisClient(OtherApisConfiguration config)
@@ -77,6 +80,11 @@ public class OtherApisClient : IDisposable
             return client;
         }
         InitializeRestClients(auth, config, tokenContext, endpoint => Build(new DiagnosticLoggingHandler(config), endpoint.BaseUrl));
+        var graphQLHttp = Build(new GraphQLHttpHandler(config), config.GraphQLBaseUrl);
+        GraphQL = new OtherGraphQLClient(
+            new GraphQLExecutor(graphQLHttp, config, tokenContext),
+            new DynamicGraphQLClient(graphQLHttp, config, tokenContext),
+            tokenContext);
         _ownedClients = [.. owned];
     }
 

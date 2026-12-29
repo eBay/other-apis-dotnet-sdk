@@ -7,7 +7,13 @@ Identity (the user's account), eBay International Shipping, machine translation 
 
 ## Installation
 
-The package `EBay.OtherApis` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.OtherApis):
+
+```bash
+dotnet add package EBay.OtherApis
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.OtherApis -c Release -o artifacts/packages

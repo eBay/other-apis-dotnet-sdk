@@ -157,7 +157,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string Street2 { get; set; }
 #endif
-        /// <summary>The third line of the street address of address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;</summary>
+        /// <summary>The third line of the street address of the address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Street3 { get; set; }

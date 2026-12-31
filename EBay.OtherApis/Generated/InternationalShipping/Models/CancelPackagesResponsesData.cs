@@ -45,7 +45,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string PackageId { get; set; }
 #endif
-        /// <summary>The result code detailing the results cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.</summary>
+        /// <summary>The result code detailing the results of the cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ResultCode { get; set; }

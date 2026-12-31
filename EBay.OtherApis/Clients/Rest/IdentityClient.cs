@@ -37,7 +37,7 @@ public sealed class IdentityClient
     /// <summary>
     /// This method retrieves the account profile information for an authenticated user, which requires a <b>User access token</b>. What is returned is controlled by the <b>scopes</b>.
     /// For a business account you use the default scope <c>commerce.identity.readonly</c>, which returns all the fields in the <b>businessAccount</b> container. These are returned because this is all public information.
-    /// For an individual account, the fields returned in the <b>individualAccount</b> container are based on the scope you use. Using the default scope, only public information, such as eBay user ID, are returned. For details about what each scope returns, see the <b>Identity API scopes</b>.
+    /// For an individual account, the fields returned in the <b>individualAccount</b> container are based on the scope you use. Using the default scope, only public information, such as eBay user ID, is returned. For details about what each scope returns, see the <b>Identity API scopes</b>.
     /// </summary>
     public Task<UserResponse?> GetUserAsync(
         string? accessToken = null,

@@ -22,7 +22,7 @@ using System;
 namespace EBay.OtherApis.Generated.InternationalShipping.Models
 {
     /// <summary>
-    /// This type defines the fields that describe a EU AR agents preferences.
+    /// This type defines the fields that describe an EU AR agent&apos;s preferences.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AgentPreferenceListResponse : IAdditionalDataHolder, IParsable

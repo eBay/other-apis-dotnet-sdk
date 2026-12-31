@@ -98,6 +98,7 @@ public sealed class VeroApiV2Client
     /// Important! "&gt;<b>Important!</b> You must be a member of the Verified Rights Owner (VeRO) Program to use this call.
     /// This method retrieves status information about a VeRO report you have submitted to eBay for copyright, trademark, or other intellectual property rights infringement.
     /// The <b>vero_report_id</b> path parameter is used to specify the eBay report for which to retrieve status information.
+    /// <b>Note:</b> Starting Jan 30, 2027 status for <b>listing</b> reports submitted will only be available through the <see href="https://vero.corp.ebay.com">VeRO Portal</see>, not through this API. Status for earlier listing reports and other report types will remain available through this API.
     /// </summary>
     public Task<VeroReport?> GetVeroReportAsync(
         string veroReportId,

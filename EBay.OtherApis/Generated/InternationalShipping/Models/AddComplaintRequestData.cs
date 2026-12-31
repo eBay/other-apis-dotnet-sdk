@@ -37,7 +37,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public List<string> AffectedPackages { get; set; }
 #endif
-        /// <summary>The date in which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; </summary>
+        /// <summary>The date on which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; </summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ComplaintDate { get; set; }
@@ -55,7 +55,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #endif
         /// <summary>The type of complaint being filed.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;ABNORMAL_COLLECTION_COMPLAINT&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;ABNORMAL_PICKUP_COMPLAINT&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;LOST_PACKAGE_COMPLAINT&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
         public global::EBay.OtherApis.Generated.InternationalShipping.Models.ComplaintTypeEnum? ComplaintType { get; set; }
-        /// <summary>The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complain being filed is associated with a specific address.</summary>
+        /// <summary>The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complaint being filed is associated with a specific address.</summary>
         public int? PreferenceId { get; set; }
         /// <summary>A remark to the seller themselves.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

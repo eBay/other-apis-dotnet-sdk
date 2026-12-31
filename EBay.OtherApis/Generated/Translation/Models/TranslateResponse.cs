@@ -33,7 +33,7 @@ namespace EBay.OtherApis.Generated.Translation.Models
         public global::EBay.OtherApis.Generated.Translation.Models.LanguageEnum? From { get; set; }
         /// <summary>The enumeration value indicates the language of the translated text.</summary>
         public global::EBay.OtherApis.Generated.Translation.Models.LanguageEnum? To { get; set; }
-        /// <summary>An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.</summary>
+        /// <summary>An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OtherApis.Generated.Translation.Models.Translation>? Translations { get; set; }

@@ -37,7 +37,7 @@ namespace EBay.OtherApis.Generated.VeroApiV2.Models
 #else
         public string ContactEmail { get; set; }
 #endif
-        /// <summary>The unique identifier associated with the reporter&apos;s VeRO account.&lt;br&gt;&lt;br&gt;This value is the username assigned to the rights owner or authorized representative submitting the report. This identifier is used to authenticate the submission and associate it with the correct VeRO account.</summary>
+        /// <summary>The VeRO Portal username of the reporter submitting the report. This is the username (an email address) the reporter uses to log in to the VeRO Portal.&lt;br&gt;&lt;br&gt;The reporter must be an active, approved VeRO Portal user with API reporting enabled and authorized for the &lt;b&gt;rightsOwnerId&lt;/b&gt;. This field identifies the reporter; it does not replace OAuth authentication.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ReporterId { get; set; }
@@ -55,7 +55,7 @@ namespace EBay.OtherApis.Generated.VeroApiV2.Models
 #else
         public List<global::EBay.OtherApis.Generated.VeroApiV2.Models.ReportViolationDetails> ReportViolations { get; set; }
 #endif
-        /// <summary>The unique identifier assigned to a Rights Owner within the VeRO Portal.&lt;br&gt;&lt;br&gt; This ID identifies the Rights Owner whose intellectual property rights are the subject of the report. Reporters submitting on behalf of a Rights Owner, including authorized representatives and third-party agents, must provide the correct Rights Owner ID. The Rights Owner ID can be found in the VeRO Portal.</summary>
+        /// <summary>The API Rights Owner ID of the rights owner whose intellectual property is the subject of the report, in the form &lt;code&gt;A-&lt;/code&gt; followed by 9 digits.&lt;br&gt;&lt;br&gt;In the VeRO Portal, go to Settings &amp;gt; Relationship to find the API Rights Owner ID for each rights owner you are authorized to report for.&lt;br&gt;&lt;br&gt;Agents and third-party reporters must send the ID of the rights owner they are reporting for, not their own. A reporter can be authorized for more than one rights owner, and each &lt;b&gt;reporterId&lt;/b&gt; and &lt;b&gt;rightsOwnerId&lt;/b&gt; pair is checked for authorization.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RightsOwnerId { get; set; }

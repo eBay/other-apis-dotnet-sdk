@@ -22,7 +22,7 @@ using System;
 namespace EBay.OtherApis.Generated.InternationalShipping.Models
 {
     /// <summary>
-    /// This type defines the list of addresses associated with a eDIS account.
+    /// This type defines the list of addresses associated with an eDIS account.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetAddressPreferenceListResponsesData : IAdditionalDataHolder, IParsable

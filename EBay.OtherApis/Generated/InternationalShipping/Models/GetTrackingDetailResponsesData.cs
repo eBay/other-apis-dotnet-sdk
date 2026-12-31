@@ -77,7 +77,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string EventPostalCode { get; set; }
 #endif
-        /// <summary>This timestamp the time and date the tracking event occurred.</summary>
+        /// <summary>This timestamp indicates the time and date the tracking event occurred.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EventTime { get; set; }

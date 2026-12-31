@@ -110,7 +110,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Actual_costs
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Actual_costsRequestBuilderGetQueryParameters 
         {
-            /// <summary>This query parameter specifies the tracking number(s) of the package(s) for which to retrieve the actual weight and cost. Tracking numbers are returned when creating packages through the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage&quot;&gt;createPackage&lt;/a&gt; method.&lt;br&gt;&lt;br&gt;Up to 200 tracking numbers can be provided.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter is required if &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; is not provided.&lt;/span&gt;</summary>
+            /// <summary>This query parameter specifies the tracking number(s) of the package(s) for which to retrieve the actual weight and cost. Tracking numbers are returned when creating packages through the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage&quot;&gt;createPackage&lt;/a&gt; method.&lt;br&gt;&lt;br&gt;Up to 200 tracking numbers can be provided.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter is required if &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; are not provided.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("tracking_numbers")]
@@ -120,7 +120,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Actual_costs
             [QueryParameter("tracking_numbers")]
             public string TrackingNumbers { get; set; }
 #endif
-            /// <summary>This query parameter specifies the start time of a transaction in UTC format.&lt;br&gt;&lt;br&gt;If the the &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; query parameters are used, the actual costs of all packages created within this date range are returned.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter and &lt;b&gt;trans_end_time&lt;/b&gt; are required if &lt;b&gt;tracking_numbers&lt;/b&gt; is not provided.&lt;/span&gt;&lt;br&gt;&lt;b&gt;Format&lt;/b&gt;: &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt;</summary>
+            /// <summary>This query parameter specifies the start time of a transaction in UTC format.&lt;br&gt;&lt;br&gt;If the &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; query parameters are used, the actual costs of all packages created within this date range are returned.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter and &lt;b&gt;trans_end_time&lt;/b&gt; are required if &lt;b&gt;tracking_numbers&lt;/b&gt; is not provided.&lt;/span&gt;&lt;br&gt;&lt;b&gt;Format&lt;/b&gt;: &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("trans_begin_time")]
@@ -130,7 +130,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Actual_costs
             [QueryParameter("trans_begin_time")]
             public string TransBeginTime { get; set; }
 #endif
-            /// <summary>This query parameter specifies ending time of a transaction in UTC format.&lt;br&gt;&lt;br&gt;If the the &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; query parameters are used, the actual costs of all packages created within this date range are returned.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter and &lt;b&gt;trans_start_time&lt;/b&gt; are required if &lt;b&gt;tracking_numbers&lt;/b&gt; is not provided.&lt;/span&gt;&lt;br&gt;&lt;b&gt;Format&lt;/b&gt;: &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt;</summary>
+            /// <summary>This query parameter specifies the ending time of a transaction in UTC format.&lt;br&gt;&lt;br&gt;If the &lt;b&gt;trans_begin_time&lt;/b&gt; and &lt;b&gt;trans_end_time&lt;/b&gt; query parameters are used, the actual costs of all packages created within this date range are returned.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This query parameter and &lt;b&gt;trans_start_time&lt;/b&gt; are required if &lt;b&gt;tracking_numbers&lt;/b&gt; is not provided.&lt;/span&gt;&lt;br&gt;&lt;b&gt;Format&lt;/b&gt;: &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("trans_end_time")]

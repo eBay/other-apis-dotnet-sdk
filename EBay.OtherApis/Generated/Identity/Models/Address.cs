@@ -53,7 +53,7 @@ namespace EBay.OtherApis.Generated.Identity.Models
 #else
         public string City { get; set; }
 #endif
-        /// <summary>The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard of the country of the address.</summary>
+        /// <summary>The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard code of the country of the address.</summary>
         public global::EBay.OtherApis.Generated.Identity.Models.CountryCodeEnum? Country { get; set; }
         /// <summary>The county of the address.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

@@ -125,7 +125,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string Street3 { get; set; }
 #endif
-        /// <summary>The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
+        /// <summary>The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
         public global::EBay.OtherApis.Generated.InternationalShipping.Models.AddressTypeEnum? Type { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::EBay.OtherApis.Generated.InternationalShipping.Models.CreateAddressPreferenceRequestData"/> and sets the default values.

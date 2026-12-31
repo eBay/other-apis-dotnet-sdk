@@ -45,7 +45,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string Company { get; set; }
 #endif
-        /// <summary>The name of the contact person associated with the the ship-to address.</summary>
+        /// <summary>The name of the contact person associated with the ship-to address.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Contact { get; set; }

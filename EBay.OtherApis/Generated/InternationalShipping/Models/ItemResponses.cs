@@ -111,7 +111,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string OrderLineItem { get; set; }
 #endif
-        /// <summary>The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.</summary>
+        /// <summary>The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PaymentDate { get; set; }

@@ -119,7 +119,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string SkuNumber { get; set; }
 #endif
-        /// <summary>The Harmonized System code for custom declaration. This value declares the category of the item..</summary>
+        /// <summary>The Harmonized System code for customs declaration. This value declares the category of the item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TariffCode { get; set; }

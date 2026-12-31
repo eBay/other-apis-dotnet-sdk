@@ -57,7 +57,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string Prev { get; set; }
 #endif
-        /// <summary>This array returns information about each CPSC profiles associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.</summary>
+        /// <summary>This array returns information about each CPSC profile associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OtherApis.Generated.InternationalShipping.Models.CpscProfile>? Profiles { get; set; }

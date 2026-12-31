@@ -199,7 +199,7 @@ public sealed class InternationalShippingClient
 
     /// <summary>
     /// Important! "&gt;<b>Important!</b> This method is only available for Greater-China based sellers with an active eDIS account.
-    /// This method is used to retrieved information about a specific bundle based on the provided bundle ID value.
+    /// This method is used to retrieve information about a specific bundle based on the provided bundle ID value.
     /// The <b>bundle_id</b> value of the bundle to be retrieved must be input as a path parameter in the request. If the call is successful, information about the bundle is returned, such as its associated consign preference ID and the tracking numbers of each package in the bundle.
     /// </summary>
     public Task<BundleDetailResponse?> GetBundleAsync(

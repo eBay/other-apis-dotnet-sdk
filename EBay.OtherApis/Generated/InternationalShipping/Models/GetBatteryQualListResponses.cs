@@ -22,7 +22,7 @@ using System;
 namespace EBay.OtherApis.Generated.InternationalShipping.Models
 {
     /// <summary>
-    /// This type defines the response container of the &lt;b&gt;getbatteryQualifications&lt;/b&gt; method.
+    /// This type defines the response container of the &lt;b&gt;getBatteryQualifications&lt;/b&gt; method.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetBatteryQualListResponses : IAdditionalDataHolder, IParsable

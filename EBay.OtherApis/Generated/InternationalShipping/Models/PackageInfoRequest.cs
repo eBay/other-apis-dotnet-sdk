@@ -89,7 +89,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string ShippingServiceId { get; set; }
 #endif
-        /// <summary>This container specifies the address details of the address ship-to address.</summary>
+        /// <summary>This container specifies the address details of the ship-to address.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OtherApis.Generated.InternationalShipping.Models.ShipToAddressRequestData? ShipToAddress { get; set; }

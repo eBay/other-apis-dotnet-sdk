@@ -61,7 +61,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string DescriptionZh { get; set; }
 #endif
-        /// <summary>This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.</summary>
+        /// <summary>This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OtherApis.Generated.InternationalShipping.Models.DirectionsResponses>? Directions { get; set; }
@@ -69,7 +69,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public List<global::EBay.OtherApis.Generated.InternationalShipping.Models.DirectionsResponses> Directions { get; set; }
 #endif
-        /// <summary>The incoterm information associated with the the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
+        /// <summary>The incoterm information associated with the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
         public global::EBay.OtherApis.Generated.InternationalShipping.Models.IncotermEnum? Incoterm { get; set; }
         /// <summary>This value indicates the maximum length (in centimeters) of the shipping package that the shipping service allows.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;</summary>
         public double? MaxLength { get; set; }
@@ -109,7 +109,7 @@ namespace EBay.OtherApis.Generated.InternationalShipping.Models
 #else
         public string NameZh { get; set; }
 #endif
-        /// <summary>The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the the &lt;b&gt;createPackage&lt;/b&gt; method.</summary>
+        /// <summary>The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the &lt;b&gt;createPackage&lt;/b&gt; method.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ShippingServiceId { get; set; }
